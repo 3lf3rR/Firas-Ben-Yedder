@@ -21,7 +21,7 @@ $ whoami
 firas@securinets_istic:~$ cat about.txt
 
   Name     : Firas Ben Yedder
-  Role     : Telecom Engineering Student
+  Role     : Telecom Engineering Student @ ISTIC
   Club     : Founder & President @ Securinets ISTIC
   Focus    : DFIR · Blue Team · CTF
   Location : Tunisia 🇹🇳
