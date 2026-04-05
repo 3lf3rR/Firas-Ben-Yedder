@@ -91,13 +91,6 @@ firas@securinets_istic:~$ cat about.txt
  
 <div align="center">
  
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=3lf3rR&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=3fb950&icon_color=58a6ff&text_color=c9d1d9&rank_icon=github" />
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=3lf3rR&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=3fb950&text_color=c9d1d9" />
- 
-</div>
- 
-<div align="center">
- 
 ![GitHub Streak](https://streak-stats.demolab.com?user=3lf3rR&theme=github-dark-blue&hide_border=true&background=0D1117&ring=3FB950&fire=58A6FF&currStreakLabel=3FB950)
  
 </div>
