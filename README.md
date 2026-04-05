@@ -62,7 +62,6 @@ firas@securinets_istic:~$ cat about.txt
 
 ![Autopsy](https://img.shields.io/badge/Autopsy-2D2D2D?style=flat-square&logoColor=white&label=🔬)
 ![Volatility](https://img.shields.io/badge/Volatility-2D2D2D?style=flat-square&label=🧪)
-![Redline](https://img.shields.io/badge/Redline-2D2D2D?style=flat-square&label=📋)
 ![FTK](https://img.shields.io/badge/FTK_Imager-2D2D2D?style=flat-square&label=💾)
 
 **Network Analysis**
